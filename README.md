@@ -1,6 +1,8 @@
 # t0ggl
 
-Open-source tools, self-hosted apps, and container images by **t0ggl**.
+**t0ggl** is an independent developer focused on small, dependable open-source software and container images. Projects prioritize clear configuration, low operational overhead, security-minded defaults, and maintainable code over feature bloat — backed by reproducible builds, automated CI and releases, and continuous automated patching and dependency updates so software stays current without manual babysitting.
+
+Issues and pull requests are welcome on any repository.
 
 - **Website:** [t0ggl.github.io](https://t0ggl.github.io/)
 - **GitHub:** [github.com/t0ggl](https://github.com/t0ggl)
