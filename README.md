@@ -4,7 +4,7 @@
 
 Issues and pull requests are welcome on any repository.
 
-- **Website:** [t0ggl.github.io](https://t0ggl.github.io/)
+- **Website:** [t0ggl.ch](https://t0ggl.ch/)
 - **GitHub:** [github.com/t0ggl](https://github.com/t0ggl)
 - **Container Registry:** [ghcr.io/t0ggl](https://github.com/t0ggl?tab=packages)
 
